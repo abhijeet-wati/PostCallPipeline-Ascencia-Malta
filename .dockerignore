@@ -1,0 +1,14 @@
+.env
+.venv/
+.git/
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+output/
+tests/
+docs/
+scripts/
+COMMANDS.md
+COMMAND.md

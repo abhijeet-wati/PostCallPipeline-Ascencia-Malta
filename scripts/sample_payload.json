@@ -1,0 +1,15 @@
+{
+  "call_id": "wacid.IhggMDA5OEYzRUZDMTQyOTlBQzBCQjU2OTY5NzE1MkUxMEMcGAsxMzYxMzM3MzY3MxUCABUcAA==",
+  "recording_status": "available",
+  "file_metadata": {
+    "file_size_bytes": 4144397,
+    "duration_seconds": 310.0,
+    "encoding_format": "audio/ogg",
+    "created_at": "2026-11-27T08:35:08.628Z"
+  },
+  "download": {
+    "url": "https://storage.googleapis.com/example-signed-recording-url",
+    "link_expires_in_seconds": 3600,
+    "method": "GET"
+  }
+}
